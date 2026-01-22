@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>موقعك بـ 1 دولار</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --primary:#2e7d32;
+      --primary-dark:#1b5e20;
+      --accent:#4caf50;
+      --bg:#f7f9fb;
+      --text:#222;
+      --muted:#6b7280;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Rubik',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    /* Header */
+    header{
+      background:linear-gradient(135deg,var(--accent),var(--primary-dark));
+      color:#fff;
+      padding:64px 20px;
+      text-align:center;
+    }
+    .container{max-width:1000px;margin:0 auto;padding:0 20px}
+    .brand{
+      display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:18px
+    }
+    .logo{
+      width:40px;height:40px;border-radius:10px;background:#fff1;border:2px solid #fff3;
+      display:grid;place-items:center;font-weight:800;color:#fff
+    }
+    h1{font-size:2.4rem;margin:0 0 12px}
+    .lead{font-size:1.05rem;opacity:.95;margin:0 0 24px}
+    .cta{
+      display:inline-block;background:#fff;color:var(--primary-dark);
+      padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;
+      box-shadow:0 8px 20px #0002;transition:.25s ease;
+    }
+    .cta:hover{transform:translateY(-2px);background:#f1f5f9}
+    .subnote{margin-top:10px;font-size:.9rem;opacity:.9}
+
+    /* Features */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:-28px}
+    .feature{
+      background:var(--card);border-radius:14px;padding:18px;box-shadow:0 6px 18px #0001
+    }
+    .feature h3{margin:0 0 8px;font-size:1.05rem;color:var(--primary)}
+    .feature p{margin:0;color:var(--muted)}
+
+    /* Testimonials */
+    section{padding:48px 0}
+    .section-title{text-align:center;margin:0 0 24px;color:var(--primary-dark)}
+    .testimonials{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .quote{
+      background:var(--card);border-left:6px solid var(--accent);
+      padding:18px;border-radius:12px;box-shadow:0 6px 18px #0001
+    }
+    .quote p{margin:0}
+    .quote .name{margin-top:8px;color:var(--muted);font-size:.95rem}
+
+    /* Secondary offer */
+    .offer{
+      background:#e8f5e9;border-radius:16px;padding:24px;text-align:center;
+      box-shadow:0 8px 20px #0001
+    }
+    .offer h3{margin:0 0 8px}
+    .price{font-size:2rem;font-weight:800;color:var(--primary-dark);margin:6px 0 14px}
+    .cta-outline{
+      display:inline-block;border:2px solid var(--primary-dark);color:var(--primary-dark);
+      padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none;transition:.25s ease
+    }
+    .cta-outline:hover{background:var(--primary-dark);color:#fff}
+
+    /* Footer */
+    footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.95rem}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .features{grid-template-columns:1fr 1fr}
+      .testimonials{grid-template-columns:1fr}
+    }
+    @media (max-width:600px){
+      h1{font-size:1.9rem}
+      .features{grid-template-columns:1fr}
+      header{padding:48px 16px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">E</div>
+        <strong>Easyweb</strong>
+      </div>
+      <h1>صمم موقعك بـ 1 دولار فقط</h1>
+      <p class="lead">تصميم زوين، تسليم سريع، وثمن رمزي باش تبدأ حضورك فالأنترنت اليوم.</p>
+      <a href="#order" class="cta">بدا دابا</a>
+      <div class="subnote">عرض محدود—صفحة هبوط احترافية + تعديل بسيط واحد.</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="features">
+      <div class="feature">
+        <h3>تصميم نظيف</h3>
+        <p>ألوان متناسقة، خط واضح، وتخطيط كيهضر على الاحترافية.</p>
+      </div>
+      <div class="feature">
+        <h3>سريع فالتسليم</h3>
+        <p>نسلم الصفحة خلال 24–48 ساعة حسب الطلب.</p>
+      </div>
+      <div class="feature">
+        <h3>موبايل-فريندلي</h3>
+        <p>كيخدم مزيان فالتلفون والتابلت والكمبيوتر.</p>
+      </div>
+    </div>
+
+    <section>
+      <h2 class="section-title">آراء الزبناء</h2>
+      <div class="testimonials">
+        <div class="quote">
+          <p>“خدمة رائعة! صفحة زوينة وبثمن لا يُصدق.”</p>
+          <div class="name">— sara م.</div>
+        </div>
+        <div class="quote">
+          <p>“التواصل سهل والتسليم كان فالسيمانة. أنصح به.”</p>
+          <div class="name">—  afnan.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="order">
+      <div class="offer">
+        <h3>باغي أكثر من صفحة وحدة؟</h3>
+        <div class="price">موقع كامل بـ 50 دولار</div>
+        <p>عدة صفحات، فورم تواصل، تحسين سرعة، ودعم لمدة شهر.</p>
+        <a href="#" class="cta-outline">طلب العرض الكامل</a>
+      </div>
+    </section>
+  </main>
+<section id="contact" class="section">
+          <h2 class="section-title">تواصل معايا</h2>
+
+  <form action="mailto:youssefgarrane15@gmail.com" method="post" enctype="text/plain" style="max-width:500px;margin:auto;">
+    <label for="name">الاسم:</label><br>
+    <input type="text" id="name" name="name" required style="width:100%;padding:10px;margin:8px 0;"><br>
+
+    <label for="email">البريد الإلكتروني:</label><br>
+    <input type="email" id="email" name="email" required style="width:100%;padding:10px;margin:8px 0;"><br>
+
+    <label for="message">الرسالة:</label><br>
+    <textarea id="message" name="message" rows="5" required style="width:100%;padding:10px;margin:8px 0;"></textarea><br>
+
+    <button type="submit" class="cta-button">إرسال</button>
+  </form>
+</section>
+
+
+
+<section id="description" class="section">
+          <h2 class="section-title">وصف الخدمة</h2>
+
+  <div style="background:#fff;padding:20px;border-radius:12px;box-shadow:0 6px 18px #0001;max-width:800px;margin:auto;">
+    <p style="font-size:1.1rem;line-height:1.8;color:#333;">
+      نقدم لكم خدمة فريدة من نوعها: إنشاء موقع إلكتروني احترافي بسعر رمزي قدره دولار واحد فقط.
+      هدفنا هو تمكين الأفراد وأصحاب المشاريع الصغيرة من الحصول على حضور رقمي أنيق وسهل الاستخدام،
+      دون الحاجة إلى ميزانية كبيرة. يتميز الموقع بتصميم عصري، توافق مع مختلف الأجهزة،
+      وسرعة في الإنجاز. هذه الخدمة مناسبة لكل من يرغب في تجربة أولى لعالم المواقع الإلكترونية
+      أو عرض فكرة بشكل سريع وجذاب.
+    </p>
+  </div>
+</section>
+
+
+
+
+
+<!-- زر وسط السطر -->
+<div class="button-container">
+  <a href="index22.html" class="pretty-button">الدفع </a>
+</div>
+
+<style>
+.button-container {
+  text-align: center; /* يخلي الزر وسط السطر */
+  margin: 30px 0;
+}
+
+.pretty-button {
+  display: inline-block;
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  border-radius: 30px;
+  text-decoration: none;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.pretty-button:hover {
+  background: linear-gradient(135deg, #43a047, #1b5e20);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.pretty-button:active {
+  transform: scale(0.95);
+}
+</style>
+
+  <footer>
+    © 2026 Easyweb — ثقة + جودة + سرعة
+  </footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>موقعك بـ 1 دولار</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body{margin:0;font-family:'Rubik',sans-serif;background:#f9f9f9;color:#222;line-height:1.7;}
+    header{background:linear-gradient(135deg,#4caf50,#2e7d32);color:#fff;padding:60px 20px;text-align:center;}
+    h1{margin:0 0 12px;font-size:2.2rem}
+    .cta{display:inline-block;background:#fff;color:#2e7d32;padding:12px 20px;border-radius:8px;font-weight:700;text-decoration:none;margin-top:16px}
+    section{padding:40px 20px;max-width:900px;margin:auto}
+    h2{text-align:center;color:#2e7d32;margin-bottom:20px}
+    p{margin-bottom:16px}
+    form{background:#fff;padding:20px;border-radius:12px;box-shadow:0 4px 12px #0001}
+    input,textarea{width:100%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:6px}
+    button{background:#2e7d32;color:#fff;padding:12px 20px;border:none;border-radius:8px;font-weight:700;cursor:pointer}
+    button:hover{background:#388e3c}
+    .offer,.binance-card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 4px 12px #0001;margin-top:20px}
+    .price{font-size:1.5rem;font-weight:800;color:#2e7d32;margin:10px 0}
+    footer{text-align:center;padding:20px;color:#666;font-size:.9rem}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>نصوب لك موقع بـ 1 دولار</h1>
+  <p>تصميم احترافي، سريع، وبثمن رمزي لتبدأ حضورك الرقمي اليوم.</p>
+  <a href="#contact" class="cta">اطلب موقعك الآن</a>
+</header>
+
+<section id="services">
+  <h2>خدماتي</h2>
+  <p>
+    أقدّم خدمة تصميم مواقع إلكترونية بسيطة واحترافية بثمن رمزي (دولار واحد فقط)، 
+    وذلك لتمكين الأفراد والشركات الصغيرة من الحصول على حضور رقمي سريع وفعّال. 
+    يتميز الموقع بالتصميم الجذاب، التوافق مع مختلف الأجهزة، وسهولة الاستخدام. 
+    كما أوفّر خدمة تطوير مواقع كاملة بأسعار مناسبة للراغبين في مزيد من الخصائص والصفحات.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>أرسل مشكلتك أو رسالتك</h2>
+  <form action="mailto:youssefgarrane15@gmail.com" method="post" enctype="text/plain">
+    <label for="name">الاسم:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">البريد الإلكتروني:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="message">الرسالة:</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">إرسال</button>
+  </form>
+</section>
+
+<section id="payment">
+  <h2>الدفع عبر PayPal</h2>
+  <div class="offer">
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+      <input type="hidden" name="cmd" value="_xclick">
+      <input type="hidden" name="business" value="your-paypal-email@example.com">
+      <input type="hidden" name="item_name" value="Website $1 Offer">
+      <input type="hidden" name="amount" value="1.00">
+      <input type="hidden" name="currency_code" value="USD">
+      <input type="submit" value="ادفع 1 دولار عبر PayPal" class="cta">
+    </form>
+  </div>
+</section>
+
+<section id="crypto">
+  <h2>الدفع بالعملات الرقمية عبر Binance</h2>
+  <div class="binance-card">
+    <p>ادفع مباشرة عبر Binance Pay باستعمال الـID التالي:</p>
+    <div style="font-weight:700;font-size:1.2rem;color:#111;">139713223</div>
+    <button onclick="navigator.clipboard.writeText('139713223')">نسخ الـID</button>
+    <ul style="margin-top:16px;color:#065f46;">
+      <li><strong>الخطوة 1:</strong> افتح تطبيق Binance ثم ادخل إلى Pay أو Transfer.</li>
+      <li><strong>الخطوة 2:</strong> اختر Send via Pay ID وأدخل الرقم <strong>139713223</strong>.</li>
+      <li><strong>الخطوة 3:</strong> حدّد المبلغ (مثلاً 1 دولار) وأكّد الدفع.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  © 2026 — خدمة مواقع احترافية بثمن رمزي
+</footer>
+
+</body>
+</html>
